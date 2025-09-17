@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>個人簡介頁面</title>
+    <style>
+      body {
+        text-align: center;
+        background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+        padding: 40px;
+        line-height: 1.8;
+      }
+
+      h1 {
+        color: #2c3e50;
+        animation: title 1.2s ease-out;
+      }
+
+      .card {
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        margin: 20px auto;
+        width: 60%;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        opacity: 0;
+      }
+
+      img {
+        animation: imga 1.5s ease-in-out;
+        transition: transform 0.3s;
+        border-radius: 10px;
+      }
+
+      img:hover {
+        transform: scale(1.1) rotate(2deg);
+      }
+
+      blockquote {
+        background: #f9f9f9;
+        border-left: 5px solid #888;
+        border-radius: 10px;
+        padding: 15px;
+        margin: 10px auto;
+        width: 80%;
+        font-style: italic;
+        color: #555;
+      }
+
+      @keyframes title {
+        from { opacity: 0; transform: translateY(-30px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      @keyframes imga {
+        from { opacity: 0; transform: scale(0.7); }
+        to { opacity: 1; transform: scale(1); }
+      }
+
+      @keyframes intro {
+        from { opacity: 0; transform: translateX(-50px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+
+      @keyframes ww {
+        from { opacity: 0; transform: translateX(50px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+
+      .about {
+        animation: intro 1.5s ease forwards;
+        animation-delay: 0.5s;
+      }
+
+      .quote {
+        animation: ww 1.5s ease forwards;
+        animation-delay: 1s;
+      }
+
+      footer {
+        margin-top: 30px;
+        font-size: 14px;
+        color: #444;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>我是資三甲的林恩愷 你好</h1>
+    <img src="saba.gif" alt="我的GIF"><br>
+
+    <div class="card about">
+      <h3>關於我 :</h3>
+      <p>生平沒什麼愛好，玩玩鳴潮、打打方舟、有事沒事就開個特戰英豪。</p>
+    </div>
+
+    <div class="card quote">
+      <p>喜歡的話 :</p>
+      <blockquote>
+        <i>我或曾夢見，與你親密無間<br>
+        醒來後發現，你我形同陌路</i>
+      </blockquote>
+    </div>
+
+    <footer>
+       2025 林恩愷 | 這是一個簡單的個人簡介頁面
+    </footer>
+  </body>
+</html>
